@@ -1,0 +1,35 @@
+name = "flooring-app"
+compatibility_date = "2025-01-01"
+compatibility_flags = ["nodejs_compat"]
+pages_build_output_dir = ".open-next/assets"
+
+[[d1_databases]]
+binding = "DB"
+database_name = "flooring-db"
+database_id = ""
+
+[[r2_buckets]]
+binding = "R2"
+bucket_name = "flooring-media"
+
+[[vectorize]]
+binding = "VECTORIZE"
+index_name = "flooring-rag"
+
+[ai]
+binding = "AI"
+
+[[kv_namespaces]]
+binding = "KV"
+id = "YOUR_KV_NAMESPACE_ID"
+
+[vars]
+NEXT_PUBLIC_SITE_NAME = "HarmonyFloor"
+NEXT_PUBLIC_LINE_URL = "https://line.me/ti/p/YOUR_LINE_ID"
+
+# Secrets — set via: wrangler secret put PAYLOAD_SECRET
+# PAYLOAD_SECRET
+# R2_ACCESS_KEY_ID
+# R2_SECRET_ACCESS_KEY
+# R2_ENDPOINT
+# LINE_NOTIFY_TOKEN
